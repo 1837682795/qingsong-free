@@ -1,0 +1,25 @@
+姓名:构建Android APK
+
+在:
+  工作流调度:
+  推:
+    分支: [主要的]
+
+工作:
+  建造:
+    运行中Ubuntu-最新
+    步骤:
+      - 用途: actions/checkout@v4
+      - 用途: actions/setup-java@v4
+        和:
+          分布：特穆林
+Java版本:'17'
+。用途:gradle/actions/setup-gradle@v4
+带有:
+          gradle版本: '8.9'
+      - 姓名:构建APK
+        运行：应用程序：汇编调试
+      - 用途: 操作/上传-artifact@v4
+        和:
+          姓名: 清歌免费APK
+          路径: app/build/outputs/apk/debug/app-debug.apk
